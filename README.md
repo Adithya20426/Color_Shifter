@@ -21,7 +21,7 @@ A fast-paced color matching arcade game built with React Native and Expo where p
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Color_Shifter.git
+git clone https://github.com/Adithya20426/Color_Shifter.git
 ```
 
 Navigate to the project:
